@@ -972,6 +972,23 @@ body.dark-mode .wide_tooltip-tip::before {
 }
 
 :root {
+  --kpd: #700000;
+  --spd: #c00000;
+  --sapd: #9B0000;
+  --uspd: #D47B9B;
+  --aspd: #fe9e00;
+  --nlp: #98c22c;
+  --ddp: #D3C24D;
+  --lvp: #FFCC00;
+  --z: #000000;
+  --bvp: #95ccc7;
+  --dvp: #D5AC27;
+  --dnvp: #3E88B3;
+  --dnf: #003755;
+  --dap: #524732;
+  --nsdap: #7A3C00;
+  --dhp: #63C489;
+  --wp: #CCAA7A;
   --psri: #FFC0CB;
   --pe: #90EE90;
   --adn: #78b3e3;
