@@ -116,6 +116,7 @@ Q.pcs_leader = "Carnazza";
 
 Q.soviet_leader = "Lenin";
 Q.soviet_germany = 0;
+Q.german_civil_war = 0;
 
 Q.ldr_name = "LDR";
 Q.ldr_full_name = "Liberals, Democrats and Radicals";
