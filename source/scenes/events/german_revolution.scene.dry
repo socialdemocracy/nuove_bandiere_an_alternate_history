@@ -1,16 +1,25 @@
-title: German October
-subtitle: The dust settles on a new Germany.
+title: <span style="color: #70060d;">**GERMAN OCTOBER**</span>
+subtitle: Something is brewing in <span style="color: #000000;">**Ge**</span><span style="color: #C00000;">**rma**</span><span style="color: #D3C24D;">**ny**</span>..
 view-if: year = 1923 and month = 10 and week = 3 and not pcdi_formed and violent_revolution and soviet_polish_victory = 1
-on-arrival: soviet_germany = 1; socialist_sentiment += 7; communist_strength += 10;
 max-visits: 1
 tags: event
 new-page: true
-achievement: spartaco_marcia_ancora
 
-= Establishment of a Soviet Germany
+= <span style="color: #70060d;">**GERMAN OCTOBER**</span>
+P
+<img class="rich-image rich-image-right" decoding="async" loading="lazy" fetchpriority="auto" src="img/german_october.jpeg" alt="" style="float:right; max-width:42%; margin: 0.2em 0 12px 1.25em; border: 2px solid rgb(0, 0, 0);"> Over the entirety of <span style="color: #000000;">**Ge**</span><span style="color: #C00000;">**rma**</span><span style="color: #D3C24D;">**ny**</span>, something has been brewing. The <span style="color: (--kpd);">**KPD**</span> has started the end phase of its supposed revolution in <span style="color: #000000;">**Ge**</span><span style="color: #C00000;">**rma**</span><span style="color: #D3C24D;">**ny**</span>, and the plan has been set in motion. The <span style="color: (--kpd);">**KPD**</span> has been able to enter multiple coalition governments with the SPD in Saxony, Thuringia, and Hamburg, utilising its posiition in government to arm paramilitaries such as the <span style="color: (--kpd);">Proletarian Hundreds</span>. It seems that the revolution in <span style="color: #000000;">**Ge**</span><span style="color: #C00000;">**rma**</span><span style="color: #D3C24D;">**ny**</span> is now inevitable.
 
-The *Kommunistische Partei Deutschlands* under the leadership of Paul Levi, have overthrown the Weimar Republic. Following strikes against then-Chancellor Wilhelm Cuno, the KPD was able to enter into coalition governments within numerous states, utilising its position to arm workers and establish paramilitary forces.
+In collaboration with the left-wing of the <span style="color: (--spd);">Sozialdemokratische Partei Deutschlands</span>, the <span style="color: (--kpd);">**KPD**</span> has begun forming combat units, with dissent from some SPD members.
 
-First Saxony, then Thuringia and finally Hamburg. In collaboration with the left-wing of the *Sozialdemokratische Partei Deutschlands*, the KPD formed combat units and following a successful workers' congress in Chemnitz, begun a general strike and mobilised its forces, achieving victory in a swift coup.
+- @did_you_really_think_they_were_gonna_win_this_is_reformist_central: <span style="color: #000000;">**Ge**</span><span style="color: #C00000;">**rma**</span><span style="color: #D3C24D;">**ny**</span> descends into civil war!
 
-A wave of socialist sentiment was occurred within Italy following the news, as well as the reinvigoration of optimism within the party, combined with a strengthening of the left-wing of the PSI. Regardless, it seems we will be able to count on further international support should we require it.
+@did_you_really_think_they_were_gonna_win_this_is_reformist_central
+on-arrival: german_civil_war = 1; socialist_sentiment += 4; communist_strength += 10; entente_relation -= 15; papal_relation -= 15
+
+<img src="img/schwarz-rot-gold.jpeg" style="float:left; margin-right:1em; margin-bottom:0.5em; width:220px; object-fit:cover; object-position:top; border:5px solid #000000ff;"> However, at the last minute, a loose end has unraveled. At the Chemnitz worker's congress, the SPD representatives have heavily argued agaisnt the revolution, however the left-wing of the SPD has joined in with the <span style="color: (--kpd);">**KPD**</span>, aiming towards securing the revolution. The <span style="color: (--kpd);">**KPD**</span> has called a general strike agaisnt the Cuno Government, and publicly proclaimed a revolutionary situation to be developing in <span style="color: #000000;">**Ge**</span><span style="color: #C00000;">**rma**</span><span style="color: #D3C24D;">**ny**</span> under Paul Levi.
+
+German October is a failure. Atleast, a part of it is. The Reichswehr moved quickly, with <span style="color: #808080;">reactionary</span> parts of it quickly launching a coup agaisnt the Stresemann cabinet. The SPD then, has called a general strike to protect the Republic with <span style="color: #000000;">**Ge**</span><span style="color: #C00000;">**rma**</span><span style="color: #D3C24D;">**ny**</span> descending into a civil war, aiming to recreate the general strike which stopped the Kapp Pustch. However, the workers are less united than before, and its seems that <span style="color: #000000;">**Ge**</span><span style="color: #C00000;">**rma**</span><span style="color: #D3C24D;">**ny**</span> is doomed to civil war.
+
+President Ebert has announced his resignation as Bavaria has also declared independence and launched a putsch agaisnt Berlin with von Kahr as its leader, with a restoration of the monarchy sure to come soon. The reaction at the [+ psi_name +] has mostly been one of dissapointment, however this does help the Communist narrative that parties such as the SPD cant be worked with for the revolution. Our relations with the <span style="color: #002654;">Ent</span><span style="color: #D7141A;">ente</span> and Holy See have also heavily decreased after our support to the <span style="color: (--kpd);">**KPD**</span> was discovered.
+
+The war settles into fixed battle lines. This will not be a quick coup, but a long civil war. <span style="color: #000000;">**Ge**</span><span style="color: #C00000;">**rma**</span><span style="color: #D3C24D;">**ny**</span> will destroy itself before it can be rebuilt again.
